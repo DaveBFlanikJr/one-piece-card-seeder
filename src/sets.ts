@@ -1,0 +1,21 @@
+
+export const SET_MAP = [
+  { set_id: "OP-01", set_name_en: "Romance Dawn",                    set_name_jp: "ROMANCE DAWN" },
+  { set_id: "OP-02", set_name_en: "Paramount War",                   set_name_jp: "頂上決戦" },
+  { set_id: "OP-03", set_name_en: "Pillars of Strength",             set_name_jp: "強大な敵" },
+  { set_id: "OP-04", set_name_en: "Kingdoms of Intrigue",            set_name_jp: "謀略の王国" },
+  { set_id: "OP-05", set_name_en: "Awakening of the New Era",        set_name_jp: "新時代の主役" },
+  { set_id: "OP-06", set_name_en: "Wings of the Captain",            set_name_jp: "双璧の覇者" },
+  { set_id: "OP-07", set_name_en: "500 Years in the Future",         set_name_jp: "500年後の未来" },
+  { set_id: "OP-08", set_name_en: "Two Legends",                     set_name_jp: "二つの伝説" },
+  { set_id: "OP-09", set_name_en: "Emperors in the New World",       set_name_jp: "新たなる皇帝" },
+  { set_id: "OP-10", set_name_en: "Royal Blood",                     set_name_jp: "王族の血統" },
+  { set_id: "OP-11", set_name_en: "A Fist of Divine Speed",          set_name_jp: "神速の拳" },
+  { set_id: "OP-12", set_name_en: "Legacy of the Master",            set_name_jp: "師弟の絆" },
+  { set_id: "OP-13", set_name_en: "Carrying On His Will",            set_name_jp: "受け継がれる意志" },
+  { set_id: "EB-01", set_name_en: "Extra Booster: Memorial Collection",          set_name_jp: "メモリアルコレクション" },
+  { set_id: "EB-02", set_name_en: "Extra Booster: Anime 25th Collection",        set_name_jp: "Anime25th collection" },
+  { set_id: "EB-03", set_name_en: "Extra Booster: One Piece Heroines Edition",   set_name_jp: "Heroines Edition" },
+  { set_id: "PRB-01", set_name_en: "Premium Booster - The Best",     set_name_jp: "プレミアムブースター ONE PIECE CARD THE BEST" },
+  { set_id: "PRB-02", set_name_en: "Premium Booster - The Best Vol.2", set_name_jp: "プレミアムブースター ONE PIECE CARD THE BEST Vol.2" },
+]
